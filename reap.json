@@ -1,0 +1,13 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Profile 1",
+      "replace_ids": [
+        109170705068800
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\endla\\Downloads\\Fleasion\\skull_purple_void.png"
+    }
+  ]
+}
